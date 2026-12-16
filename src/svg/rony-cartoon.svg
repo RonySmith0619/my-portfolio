@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 840" role="img" aria-labelledby="title description">
+  <title id="title">Cartoon developer portrait</title>
+  <description id="description">A stylized software engineer seated at a laptop in a modern workspace.</description>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9edf2"/>
+      <stop offset="1" stop-color="#b9c8dc"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f82a8"/>
+      <stop offset="1" stop-color="#263d59"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172538"/>
+      <stop offset="1" stop-color="#0d1420"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="840" height="840" fill="url(#bg)"/>
+  <circle cx="670" cy="145" r="92" fill="#eef7f7" opacity=".7"/>
+  <circle cx="132" cy="184" r="48" fill="#91b7c7" opacity=".35"/>
+
+  <path d="M0 650 C180 610 260 690 420 650 C590 608 680 690 840 620 V840 H0Z" fill="#8fa8b7"/>
+  <rect x="62" y="535" width="716" height="34" rx="17" fill="#cbd7dc"/>
+  <rect x="92" y="569" width="656" height="22" rx="11" fill="#7f969f"/>
+
+  <ellipse cx="420" cy="762" rx="258" ry="42" fill="#718895" opacity=".55"/>
+
+  <path d="M278 840 C286 713 316 613 391 585 H461 C537 612 563 712 570 840Z" fill="url(#shirt)"/>
+  <path d="M391 585 C401 626 448 627 461 585 L492 610 C472 659 377 658 356 610Z" fill="#b9c0a9"/>
+
+  <path d="M350 442 C350 350 387 298 425 298 C465 298 500 348 497 442 C494 524 469 592 424 592 C378 592 350 524 350 442Z" fill="#d6a47f"/>
+  <path d="M350 425 C326 417 316 441 322 472 C328 502 343 512 360 502Z" fill="#c89170"/>
+  <path d="M497 425 C521 417 531 441 525 472 C519 502 504 512 487 502Z" fill="#c89170"/>
+
+  <path d="M341 426 C339 352 351 296 423 278 C502 258 522 327 508 420 C495 394 485 357 480 333 C441 361 399 350 366 329 C357 363 352 397 341 426Z" fill="#26303a"/>
+  <path d="M364 326 C381 273 443 251 493 289 C470 271 420 264 380 299Z" fill="#3a4650"/>
+
+  <ellipse cx="394" cy="441" rx="9" ry="11" fill="#2a3036"/>
+  <ellipse cx="456" cy="441" rx="9" ry="11" fill="#2a3036"/>
+  <path d="M424 447 C421 469 417 484 433 486" fill="none" stroke="#a26f53" stroke-width="7" stroke-linecap="round"/>
+  <path d="M389 518 C409 538 442 540 462 516 C443 519 411 521 389 518Z" fill="#7b4d43"/>
+  <path d="M401 518 C416 525 436 525 450 516" fill="none" stroke="#f1d2c1" stroke-width="5" stroke-linecap="round"/>
+
+  <g fill="#76b7dd" opacity=".95">
+    <rect x="206" y="598" width="174" height="112" rx="12" transform="rotate(-5 206 598)" fill="#9ec8d7"/>
+    <rect x="223" y="611" width="140" height="86" rx="7" transform="rotate(-5 223 611)" fill="url(#screen)"/>
+    <path d="M241 638 l28 7 -4 10 -28-7zM241 664 l20 5 -4 10 -20-5zM281 644 l42 10" fill="none" stroke="#66c5bb" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <path d="M348 649 C321 639 296 654 297 681 C298 706 324 716 348 701Z" fill="#d6a47f"/>
+  <path d="M500 649 C527 639 552 654 551 681 C550 706 524 716 500 701Z" fill="#d6a47f"/>
+
+  <rect x="440" y="604" width="204" height="122" rx="12" fill="#b5cad5"/>
+  <rect x="455" y="619" width="174" height="92" rx="7" fill="url(#screen)"/>
+  <path d="M481 654 h35M481 675 h62M481 696 h46" fill="none" stroke="#72c3d0" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="610" cy="650" r="10" fill="#a78bfa"/>
+  <circle cx="610" cy="681" r="10" fill="#55d5ff"/>
+
+  <path d="M455 726 h174 l45 35 H410Z" fill="#91aab7"/>
+  <path d="M410 761 h264" fill="none" stroke="#d8e3e6" stroke-width="8" stroke-linecap="round"/>
+
+  <g opacity=".72" fill="#657d91">
+    <rect x="128" y="263" width="12" height="272" rx="6"/>
+    <rect x="92" y="297" width="84" height="12" rx="6"/>
+    <circle cx="134" cy="247" r="34" fill="#dce9ea"/>
+  </g>
+  <path d="M134 221 v52M108 247 h52" stroke="#829daf" stroke-width="10" stroke-linecap="round"/>
+</svg>
