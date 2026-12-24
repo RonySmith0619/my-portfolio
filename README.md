@@ -42,7 +42,7 @@ Replace the visible placeholders in `index.html` with verified employment histor
 
 ## Deployment
 
-Deploy the repository root to a static host; there is no build command. The target portfolio URL is [ronysmith.vercel.app](https://ronysmith.vercel.app/). 
+Deploy the repository root to a static host; there is no build command. The target portfolio URL is [ronysmith-portfolio.vercel.app](https://ronysmith-portfolio.vercel.app/).
 
 ## License
 
