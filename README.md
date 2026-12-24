@@ -1,4 +1,4 @@
-# Rony Smith | Senior Full-Stack Engineer & AI Developer
+﻿# Rony Smith | Senior Full-Stack Engineer & AI Developer
 
 A responsive, single-page portfolio for Rony Smith. The site presents full-stack engineering, AI focus areas, selected client work, and direct contact options.
 
@@ -31,7 +31,7 @@ Then visit [http://localhost:8000](http://localhost:8000).
 
 ## Contact
 
-- Email: [ronysmith@gmail.com](mailto:ronysmith@gmail.com)
+- Email: [smithrony0619@gmail.com](mailto:smithrony0619@gmail.com)
 - Schedule a conversation: [Calendly](https://calendly.com/smithrony0619/)
 - GitHub: [github.com/RonySmith0619](https://github.com/RonySmith0619)
 
