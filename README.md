@@ -9,7 +9,7 @@ A responsive, single-page portfolio for Rony Smith. The site presents full-stack
 - **Technical expertise:** engineering disciplines, with verification notes for tools that still need confirmation.
 - **Selected work:** four existing client projects with live links and project-detail placeholders, with a separate technology illustration as the section background.
 - **AI engineering:** stated focus areas and a placeholder for a verified AI case study.
-- **Engineering philosophy and contact:** principles, email, Calendly, GitHub, and the contact form.
+- **Engineering philosophy and contact:** principles, email, Calendly, GitHub, Discord, and the contact form.
 
 ## Technology
 
@@ -34,6 +34,7 @@ Then visit [http://localhost:8000](http://localhost:8000).
 - Email: [smithrony0619@gmail.com](mailto:smithrony0619@gmail.com)
 - Schedule a conversation: [Calendly](https://calendly.com/smithrony0619/)
 - GitHub: [github.com/RonySmith0619](https://github.com/RonySmith0619)
+- Discord: `makintoshi0619`
 
 ## Content verification before publishing
 
@@ -41,7 +42,7 @@ Replace the visible placeholders in `index.html` with verified employment histor
 
 ## Deployment
 
-Deploy the repository root to a static host; there is no build command. The target portfolio URL is [ronysmith.vercel.app](https://ronysmith.vercel.app/). This repository also contains a `CNAME` for `v1.vinodjangid.site`; confirm the intended hosting provider and primary domain before changing deployment configuration.
+Deploy the repository root to a static host; there is no build command. The target portfolio URL is [ronysmith.vercel.app](https://ronysmith.vercel.app/). 
 
 ## License
 
